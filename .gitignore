@@ -1,0 +1,8 @@
+# build artifacts
+mdb
+mdb.exe
+*.o
+# runtime data directories
+/data/
+/demo_data/
+/big_data/
